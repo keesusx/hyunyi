@@ -1,0 +1,36 @@
+.level-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.level-bar__labels {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+}
+
+.level-bar__level {
+  font-weight: 700;
+  color: var(--color-secondary);
+}
+
+.level-bar__exp {
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.level-bar__track {
+  height: 12px;
+  background: var(--color-border);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.level-bar__fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+  border-radius: 6px;
+  transition: width 0.5s ease-out;
+}

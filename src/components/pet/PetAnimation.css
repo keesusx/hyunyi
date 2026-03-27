@@ -1,0 +1,49 @@
+.pet-animation {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pet-animation__sprite {
+  display: block;
+  line-height: 1;
+}
+
+.pet-animation__mood {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  font-size: 0.5em;
+  animation: float 2s ease-in-out infinite;
+}
+
+/* Stage sizes */
+.pet-animation--egg .pet-animation__sprite { font-size: 80px; }
+.pet-animation--baby .pet-animation__sprite { font-size: 100px; }
+.pet-animation--teen .pet-animation__sprite { font-size: 130px; }
+.pet-animation--adult .pet-animation__sprite { font-size: 160px; }
+
+/* Mood animations */
+.pet-animation--egg { animation: rock 3s ease-in-out infinite; }
+.pet-animation--baby { animation: bounce 2s ease-in-out infinite; }
+.pet-animation--teen { animation: bounce 1.8s ease-in-out infinite; }
+.pet-animation--adult { animation: float 3s ease-in-out infinite; }
+
+.pet-animation--excited { animation: wiggle 0.5s ease-in-out infinite !important; }
+.pet-animation--sad { animation: none !important; filter: grayscale(0.3); }
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes rock {
+  0%, 100% { transform: rotate(-8deg); }
+  50% { transform: rotate(8deg); }
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-10deg) scale(1.1); }
+  50% { transform: rotate(10deg) scale(1.1); }
+}

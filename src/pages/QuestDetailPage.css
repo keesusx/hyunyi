@@ -1,0 +1,65 @@
+.quest-detail-page {
+  padding: 16px;
+  animation: fadeIn 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.quest-detail-page__back {
+  color: var(--color-secondary);
+  font-weight: 600;
+  padding: 4px 0;
+  align-self: flex-start;
+}
+
+.quest-detail-page__header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 0;
+}
+
+.quest-detail-page__icon {
+  font-size: 56px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.quest-detail-page__title {
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.quest-detail-page__desc {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  max-width: 280px;
+}
+
+.quest-detail-page__rewards {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.quest-detail-page__reward {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--color-bg);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+}
+
+.quest-detail-page__error {
+  text-align: center;
+  color: var(--color-text-muted);
+  padding: 40px;
+}

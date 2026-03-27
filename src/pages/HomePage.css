@@ -1,0 +1,32 @@
+.home-page {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  animation: fadeIn 0.3s ease;
+}
+
+.home-page__loading {
+  text-align: center;
+  color: var(--color-text-muted);
+  padding: 40px;
+}
+
+.home-page__section {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+}
+
+.home-page__section-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.home-page__hint {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}

@@ -1,0 +1,102 @@
+.quest-card {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: var(--color-surface);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  text-align: left;
+  transition: all 0.2s ease;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+}
+
+.quest-card:not(:disabled):hover {
+  border-color: var(--color-primary-dark);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.quest-card:not(:disabled):active {
+  transform: translateY(0);
+}
+
+.quest-card--completed {
+  opacity: 0.65;
+  border-color: var(--color-success);
+  background: #f0faf5;
+}
+
+.quest-card__icon {
+  font-size: 32px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.quest-card__body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.quest-card__title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.quest-card__title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.quest-card__type {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.quest-card__type--photo { background: #e3f0ff; color: #1a73e8; }
+.quest-card__type--check { background: #e6f9ed; color: #1a8a3f; }
+.quest-card__type--text { background: #f0e6ff; color: #7c3aed; }
+
+.quest-card__desc {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  line-height: 1.4;
+}
+
+.quest-card__progress {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-secondary);
+}
+
+.quest-card__rewards {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.quest-card__reward {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.quest-card__done {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #1a8a3f;
+}

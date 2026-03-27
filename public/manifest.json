@@ -1,0 +1,13 @@
+{
+  "name": "단지 퀘스트",
+  "short_name": "단지퀘스트",
+  "description": "아파트 단지 입주민을 위한 퀘스트 게임",
+  "display": "standalone",
+  "start_url": "/",
+  "theme_color": "#A8D8EA",
+  "background_color": "#F8F9FA",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
